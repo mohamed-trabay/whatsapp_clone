@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:go_router/go_router.dart';
 import 'package:whatsapp_clone/core/utils/app_router.dart';
 import 'package:whatsapp_clone/core/utils/assets.dart';
@@ -26,7 +27,7 @@ class _SplashViewBodyState extends State<SplashViewBody> {
           children: [
             const Spacer(),
 
-            Center(child: Image.asset(AssetsData.logo, height: 100)),
+            Center(child: Image.asset(AssetsData.logo, height: 80.w)),
             const Spacer(),
             const Padding(
               padding: EdgeInsets.only(bottom: 30.0),
@@ -39,7 +40,7 @@ class _SplashViewBodyState extends State<SplashViewBody> {
   }
 
   void navigateToHome() {
-    Future.delayed(const Duration(seconds: 2), () {
+    Future.delayed(const Duration(seconds: 3), () {
       // ignore: use_build_context_synchronously
       GoRouter.of(context).pushReplacement(AppRouter.kHomeView);
     });

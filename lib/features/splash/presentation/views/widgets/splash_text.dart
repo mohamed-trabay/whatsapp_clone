@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:whatsapp_clone/core/styles/app_styles.dart';
 import 'package:whatsapp_clone/core/utils/assets.dart';
 
 class SplashText extends StatelessWidget {
@@ -8,12 +10,9 @@ class SplashText extends StatelessWidget {
   Widget build(BuildContext context) {
     return Column(
       children: [
-        const Text(
-          "From",
-          style: TextStyle(fontSize: 18, fontWeight: FontWeight.w500),
-        ),
-        const SizedBox(height: 7),
-        Image.asset(AssetsData.meetaPic, height: 30),
+        const Text("from", style: AppStyles.textStyle16),
+        const SizedBox(height: 3),
+        Image.asset(AssetsData.meetaPic, height: 30.w),
       ],
     );
   }
