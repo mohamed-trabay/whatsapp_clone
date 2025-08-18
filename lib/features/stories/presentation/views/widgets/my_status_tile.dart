@@ -9,7 +9,6 @@ class MyStatusTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ListTile(
-      //  contentPadding: EdgeInsets.symmetric(horizontal: 15.w),
       title: Text(
         'Add Status',
         style: AppStyles.textStyle17.copyWith(fontWeight: FontWeight.w600),

@@ -102,7 +102,7 @@ class ChatData {
     const StoryModel(
       name: "Ebrahim",
       imageUrl:
-          "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&h=200&fit=crop&crop=face",
+          "https://images.unsplash.com/photo-1578852612716-854e527abf2e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fHN0b3J5fGVufDB8fDB8fHww",
       time: "30 min ago",
       isNew: false,
     ),
@@ -130,7 +130,7 @@ class ChatData {
     const StoryModel(
       name: "Nour",
       imageUrl:
-          "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=200&h=200&fit=crop&crop=face",
+          "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cGxheXxlbnwwfHwwfHx8MA%3D%3D",
       time: "Yesterday",
       isNew: true,
     ),

@@ -19,10 +19,6 @@ class AppBottomNavigationBar extends StatelessWidget {
         return 0;
       case AppRouter.kubdateView:
         return 1;
-      // case AppRouter.kHomeView:
-      //   return 2;
-      // case AppRouter.kChatView:
-      //   return 3;
       default:
         return 0;
     }
@@ -55,12 +51,6 @@ class AppBottomNavigationBar extends StatelessWidget {
           case 1:
             context.go(AppRouter.kubdateView);
             break;
-          // case 2:
-          //   context.go(AppRouter.kChatView);
-          //   break;
-          // case 3:
-          //   context.go(AppRouter.kChatView);
-          //  break;
         }
       },
       items: [

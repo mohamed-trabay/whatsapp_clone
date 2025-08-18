@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:whatsapp_clone/features/stories/data/models/story_model.dart';
 
 class StoryContentWidget extends StatelessWidget {
-  final int storyIndex;
+  final StoryModel story;
+  final int? storyIndex;
 
-  const StoryContentWidget({super.key, required this.storyIndex});
+  const StoryContentWidget({super.key, required this.story, this.storyIndex});
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +20,9 @@ class StoryContentWidget extends StatelessWidget {
       width: double.infinity,
       height: double.infinity,
       child: Image.network(
-        storyImages[storyIndex],
+        story.imageUrl.isNotEmpty
+            ? story.imageUrl
+            : storyImages[storyIndex ?? 0],
         fit: BoxFit.cover,
         loadingBuilder: (context, child, loadingProgress) {
           if (loadingProgress == null) return child;

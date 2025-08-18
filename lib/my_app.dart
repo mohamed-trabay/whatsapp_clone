@@ -8,7 +8,6 @@ import 'package:whatsapp_clone/features/home/presentation/manger/chat_cubit/chat
 class WhatsApp extends StatelessWidget {
   const WhatsApp({super.key});
 
-  // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
     return ScreenUtilInit(

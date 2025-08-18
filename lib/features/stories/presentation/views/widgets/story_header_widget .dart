@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:whatsapp_clone/core/styles/app_styles.dart';
+import 'package:whatsapp_clone/features/stories/data/models/story_model.dart';
 
 class StoryHeaderWidget extends StatelessWidget {
-  const StoryHeaderWidget({super.key});
+  const StoryHeaderWidget({super.key, required this.story});
+  final StoryModel story;
 
   @override
   Widget build(BuildContext context) {
@@ -21,9 +23,7 @@ class StoryHeaderWidget extends StatelessWidget {
 
           CircleAvatar(
             radius: 20.r,
-            backgroundImage: const NetworkImage(
-              'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face',
-            ),
+            backgroundImage: NetworkImage(story.imageUrl),
           ),
 
           SizedBox(width: 12.w),
@@ -33,12 +33,12 @@ class StoryHeaderWidget extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Mr. Strickland',
+                  story.name,
                   style: AppStyles.textStyle17.copyWith(color: Colors.white),
                 ),
                 SizedBox(height: 2.h),
                 Text(
-                  '4h ago',
+                  story.time,
                   style: TextStyle(
                     color: Colors.white.withOpacity(0.9),
                     fontSize: 13.sp,
