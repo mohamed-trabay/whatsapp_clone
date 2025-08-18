@@ -1,3 +1,5 @@
+// ignore_for_file: deprecated_member_use
+
 import 'package:flutter/material.dart';
 import 'package:whatsapp_clone/core/constants/app_colors.dart';
 import 'package:whatsapp_clone/core/styles/app_styles.dart';

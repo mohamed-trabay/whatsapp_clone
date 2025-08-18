@@ -16,13 +16,8 @@ class AppStyles {
     fontSize: 17,
     fontWeight: FontWeight.w600,
   );
-  static const textStyle28B = TextStyle(
-    fontSize: 28,
-    fontWeight: FontWeight.w700,
-    color: AppColors.green,
-  );
 
-  static const textStyle28R = TextStyle(
+  static const regulartextStyle28 = TextStyle(
     fontSize: 28,
     fontWeight: FontWeight.w400,
   );
@@ -37,4 +32,25 @@ class AppStyles {
     fontWeight: FontWeight.w500,
     color: Color(0xff656565),
   );
+  static TextStyle boldTextStyle28(BuildContext context) {
+    return TextStyle(
+      fontSize: 28,
+      fontWeight: FontWeight.w700,
+      color:
+          Theme.of(context).brightness == Brightness.light
+              ? AppColors.green
+              : Colors.white,
+    );
+  }
+
+  static TextStyle textStyle10(BuildContext context) {
+    return TextStyle(
+      fontSize: 11,
+      fontWeight: FontWeight.w700,
+      color:
+          Theme.of(context).brightness == Brightness.light
+              ? Colors.white
+              : Colors.black,
+    );
+  }
 }

@@ -11,6 +11,7 @@ class FilterItem extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 8.0),
       decoration: BoxDecoration(
+        // ignore: deprecated_member_use
         color: AppColors.grey.withOpacity(0.2),
         borderRadius: BorderRadius.circular(16.0),
         boxShadow: const [],

@@ -15,17 +15,22 @@ class HomeViewBody extends StatelessWidget {
       appBar: CustomAppBAr(
         title: 'WhatsApp',
         icon: Icons.photo_camera_outlined,
-        textStyle: AppStyles.textStyle28B,
+        textStyle: AppStyles.boldTextStyle28(context),
       ),
-      body: const Column(
-        children: [
-          SizedBox(height: 16.0),
-
-          CustomTextfield(),
-          SizedBox(height: 16.0),
-          FilterListView(),
-          SizedBox(height: 16),
-          Expanded(child: ChatListView()),
+      body: const CustomScrollView(
+        physics: BouncingScrollPhysics(),
+        slivers: [
+          SliverToBoxAdapter(
+            child: Column(
+              children: [
+                CustomTextfield(),
+                SizedBox(height: 16.0),
+                FilterListView(),
+                SizedBox(height: 16),
+              ],
+            ),
+          ),
+          SliverToBoxAdapter(child: ChatListView()),
         ],
       ),
 

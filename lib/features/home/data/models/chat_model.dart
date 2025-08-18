@@ -1,14 +1,15 @@
 class ChatModel {
-  final String name, lastMessage, time, avatarUrl;
-  final bool pinned, muted;
-  final int unread;
+  final String name;
+  final String lastMessage;
+  final String time;
+  final int unreadCount;
+  final String imageUrl;
+
   ChatModel({
     required this.name,
     required this.lastMessage,
     required this.time,
-    required this.avatarUrl,
-    this.pinned = false,
-    this.muted = false,
-    this.unread = 0,
+    required this.unreadCount,
+    required this.imageUrl,
   });
 }

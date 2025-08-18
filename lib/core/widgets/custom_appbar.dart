@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
+// ignore: non_constant_identifier_names
 AppBar CustomAppBAr({
   required String title,
   required IconData icon,
